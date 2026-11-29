@@ -1,0 +1,16 @@
+yt-dlp
+imageio-ffmpeg
+pandas
+ipykernel
+nbconvert
+torch  # CUDA build: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu126
+torchaudio
+demucs
+soundfile
+numpy
+torchcrepe
+scipy
+matplotlib
+pyarrow
+statsmodels
+scikit-learn

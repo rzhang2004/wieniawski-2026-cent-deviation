@@ -1,0 +1,6 @@
+.venv/
+data/audio/
+.ipynb_checkpoints/
+__pycache__/
+data/stems/
+data/pitch/
